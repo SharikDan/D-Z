@@ -1,2 +1,2 @@
 def scale_recipe(recipe, portions):
-    return {ingredient: amound * portions for ingredient, amound in recipe.items()}
+    return {ingredient: amount * portions for ingredient, amount in recipe.items()}

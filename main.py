@@ -13,7 +13,7 @@ def main():
     scaled = scale_recipe(recipe, portions)
 
     print(f'\nИнгредиенты на {portions} порций:')
-    for ingredient, amound in scaled.items():
+    for ingredient, amount in scaled.items():
         print(f"- {ingredient} : {amound} г")
 
 main()
